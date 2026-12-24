@@ -19,6 +19,8 @@ jobs:
           java-version: '17'
       - run: npm install
       - run: |
+          mkdir -p www
+          cp index.html www/
           if [ ! -d "android" ]; then npx cap add android; fi
           npx cap sync android
       - run: |
