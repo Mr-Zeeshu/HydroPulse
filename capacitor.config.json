@@ -1,0 +1,10 @@
+{
+  "appId": "com.zishedits.hydropulse",
+  "appName": "HydroPulse",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#38BDF8"
+    }
+  }
+}
